@@ -42,19 +42,7 @@ Pressing the <kbd>Win</kbd> key summons an omnibar for launching applications, s
 
 ---
 
-## Getting Started
-
-1. **Launch:** Run `Kestrel-Setup.exe` or execute the standalone `Kestrel.exe`.
-2. **Summon:** Press <kbd>Win</kbd> (single tap) from any application.
-3. **Execute:**
-   - Type an application or file name (or prefix with `file <query>` / `f <query>`) and press <kbd>Enter</kbd> to open.
-   - Type `incognito` (or `incognito <url or search>`) to launch a private browser window.
-   - Type `ram` to view live RAM telemetry and open Memory Reduct Studio (<kbd>Ctrl</kbd> + <kbd>M</kbd>).
-   - Type `clip` or press <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>V</kbd> to browse and paste clipboard history entries.
-   - Press <kbd>Tab</kbd> or type `ai <prompt>` to open the native AI Assistant overlay.
-4. **Dismiss:** Press <kbd>Esc</kbd> to clear the query or dismiss the command bar.
-
----
+## Features
 
 ### Instant Application and Inline File Search
 - **Indexed App & File Search:** Indexes Start Menu, Desktop, and UWP apps alongside local files across `Desktop`, `Downloads`, `Documents`, and `%USERPROFILE%\Projects` (up to depth 4, max 3,500 files).
@@ -158,7 +146,7 @@ Pushing a `v*` tag triggers [`.github/workflows/release.yml`](.github/workflows/
 <details>
 <summary><strong>Windows SmartScreen displays "Windows protected your PC". How should this be handled?</strong></summary>
 
-Kestrel is open-source software distributed without an enterprise EV code-signing certificate. Consequently, Windows SmartScreen may present an informational notice on initial launch. Select **More info** followed by **Run anyway**. Source code and reproducible build instructions are accessible for inspection within the repository.
+Kestrel is open-source software distributed without an enterprise EV code-signing certificate, so Windows SmartScreen may show an informational notice on initial launch. Select **More info** and then **Run anyway**. Source code and build instructions are available in this repository.
 </details>
 
 <details>
@@ -200,7 +188,3 @@ Kestrel remains resident in the Windows System Tray notification area. When **Lo
 
 Developed and maintained by [**Noventra-labs**](https://github.com/Noventra-labs).  
 Distributed under the **MIT License**.
-
----
-
-**Kestrel — Fast, keyboard-driven command bar for Windows.**
